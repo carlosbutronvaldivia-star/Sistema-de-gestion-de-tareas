@@ -1,0 +1,9 @@
+{"python.languageServer": "Pylance",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.diagnosticMode": "workspace",
+  "python.linting.enabled": true,
+  "python.linting.pylintEnabled": true,
+  "python.linting.flake8Enabled": false,
+  "editor.formatOnSave": true,
+  "files.autoSave": "off"
+}
